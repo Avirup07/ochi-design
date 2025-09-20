@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Founders Grotesk"; /* Name your font */
+  src: url("/fonts/FoundersGrotesk-Semibold.ttf") format("truetype"); /* Path to your font file */
+}
