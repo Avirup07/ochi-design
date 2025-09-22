@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 
-function Eyes() {
+export default function Eyes() {
   let [rotate, setRotate] = useState(0);
 
   useEffect(() => {
@@ -50,5 +50,3 @@ function Eyes() {
     </div>
   );
 }
-
-export default Eyes;

@@ -2,7 +2,7 @@ import React from "react";
 import { RxArrowTopRight } from "react-icons/rx";
 import { motion } from "framer-motion";
 
-function Landing() {
+export default function Landing() {
   return (
     <div data-scroll data-scroll-section data-scroll-speed="-0.7" className="w-full h-screen bg-[#F1F1F1] p-1">
       <div className="textstructure mt-35 px-15">
@@ -53,5 +53,3 @@ function Landing() {
     </div>
   );
 }
-
-export default Landing;

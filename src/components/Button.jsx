@@ -1,6 +1,6 @@
 import React from 'react'
 
-function Button({ text, theme }) {
+export default function Button({ text, theme }) {
   return (
     <div>
       <button
@@ -13,14 +13,10 @@ function Button({ text, theme }) {
         {text}
         <div
           className={`w-[8.5px] h-[8.5px] ${
-            theme === "black"
-              ? "bg-white"
-              : "bg-[#212121]"
+            theme === "black" ? "bg-white" : "bg-[#212121]"
           } rounded-full`}
         ></div>
       </button>
     </div>
   );
 }
-
-export default Button

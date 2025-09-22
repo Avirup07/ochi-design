@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Power4 } from "gsap/all"
 import React, { useState } from "react";
 
-function Cards({ name, img, fallbackColor, align }) {
+export default function Cards({ name, img, fallbackColor, align }) {
   const [isHovering, setHovering] = useState(false);
 
   // Determine className based on `align` prop
@@ -67,5 +67,3 @@ function Cards({ name, img, fallbackColor, align }) {
     </div>
   );
 }
-
-export default Cards;

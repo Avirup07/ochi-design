@@ -1,6 +1,6 @@
 import React from "react";
 
-function Navbar() {
+export default function Navbar() {
   return (
     <div className="fixed z-[999] w-full px-15 py-5 font-['Neue_Montreal'] flex items-center justify-between backdrop-blur-[8px]">
       <div className="logo">
@@ -48,5 +48,3 @@ function Navbar() {
     </div>
   );
 }
-
-export default Navbar;

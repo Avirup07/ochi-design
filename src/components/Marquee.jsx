@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 
-function Marquee() {
+export default function Marquee() {
   return (
     <div
       data-scroll
@@ -30,5 +30,3 @@ function Marquee() {
     </div>
   );
 }
-
-export default Marquee;

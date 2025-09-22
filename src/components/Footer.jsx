@@ -1,6 +1,6 @@
 import React from "react";
 
-function Footer() {
+export default function Footer() {
   return (
     <div className="w-full h-screen rounded-3xl px-15 pt-25 pb-10 flex gap-5">
       <div className="w-1/2 h-full flex flex-col justify-between font-[Founders_Grotesk] uppercase text-[20vh] -tracking-[1.5px] leading-24">
@@ -70,5 +70,3 @@ function Footer() {
     </div>
   );
 }
-
-export default Footer;

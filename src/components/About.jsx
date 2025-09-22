@@ -1,7 +1,7 @@
 import React from "react";
 import Button from "./Button";
 
-function About() {
+export default function About() {
   return (
     <div className="w-full pt-25 pb-8 bg-[#CDEA68] rounded-3xl text-[#212121]">
       <p className="font-['Neue_Montreal'] text-6xl px-15">
@@ -24,5 +24,3 @@ function About() {
     </div>
   );
 }
-
-export default About;

@@ -2,7 +2,7 @@ import React from "react";
 import Card from "./FeaturedCards"
 import Button from "./Button";
 
-function Featured() {
+export default function Featured() {
   return (
     <div className="w-full py-25 rounded-t-3xl bg-[#F1F1F1] text-[#212121]">
       <p className="font-['Neue_Montreal'] text-6xl px-15 tracking-tight">
@@ -74,5 +74,3 @@ function Featured() {
     </div>
   );
 }
-
-export default Featured;

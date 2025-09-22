@@ -1,6 +1,6 @@
 import React from "react";
 
-function Cards() {
+export default function Cards() {
   return (
     <div className="w-full h-screen flex gap-4 bg-[#F1F1F1] px-15 rounded-xl overflow-hidden">
       <div className="cardcontainer w-1/2 h-[57vh]">
@@ -46,5 +46,3 @@ function Cards() {
     </div>
   );
 }
-
-export default Cards;

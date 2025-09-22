@@ -1,7 +1,7 @@
 import React from "react";
 import Button from "./Button";
 
-function Contact() {
+export default function Contact() {
   return (
     <div className="w-full bg-[#CDEA68] pt-43 font-[Founders_Grotesk] rounded-t-3xl flex flex-col items-center">
       <p className="text-[33vh] uppercase leading-40 tracking-[-0.15rem] text-center">
@@ -15,5 +15,3 @@ function Contact() {
     </div>
   );
 }
-
-export default Contact;
